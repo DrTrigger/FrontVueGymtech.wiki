@@ -1,1 +1,0 @@
-Bem-vindo(a) a wiki do projeto GymTech! Prossiga para a aba "Sumário" para ver os tópicos abordados nesta wiki.
